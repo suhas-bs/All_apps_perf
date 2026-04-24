@@ -1,0 +1,1 @@
+# Minutes AdOps — core package
